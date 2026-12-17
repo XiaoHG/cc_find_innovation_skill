@@ -1,9 +1,9 @@
 ---
-name: cc_find_innovation_skill
+name: cc-find-innovation-skill
 description: "文献矩阵拆解与公式/理论驱动的创新挖掘技能：先内嵌执行文献矩阵法能力（通读全文、按 7 个维度/矩阵字段提取信息、列出全部图表、挑选 1–3 个核心图表、用 PyMuPDF 按 200 dpi 裁剪并逐张视觉检查截图、生成带核心图表截图的文献矩阵数据/Excel），再基于拆解结果提取原文创新模块、识别可替换/可延伸环节、检索匹配数学公式/理论/方法、形成可落地的新创新点与改写/验证方案；最终每篇文献占 Excel 一行，所有字段独立成列，输出带核心图表截图的统一创新矩阵 Excel 与截图 zip。当用户要求文献创新点挖掘、创新模块提取、公式/理论替换创新、创新点生成、文献创新矩阵 Excel、带核心图表的文献创新分析表时使用。Use when the user asks for innovation mining from papers, extracting innovation modules, formula/theory-driven innovation ideas, or a unified innovation matrix Excel with core figure screenshots. Triggers: 创新点挖掘, 创新模块提取, 公式替换, 理论替换, 创新矩阵, 创新矩阵Excel, 文献创新分析, 文献创新矩阵, 创新点生成, 文献矩阵+创新, find innovation, innovation matrix."
 ---
 
-# cc_find_innovation_skill
+# cc-find-innovation-skill
 
 本技能将 **文献矩阵法拆解能力** 与 **创新点挖掘能力** 内嵌为一个完整流程：
 

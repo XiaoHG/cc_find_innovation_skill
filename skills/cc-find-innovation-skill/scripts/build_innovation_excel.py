@@ -724,7 +724,7 @@ def build_info_sheet(ws, papers: list[dict], topic: str, date_str: str,
         (
             "说明",
             "“图表清单”工作表列出每篇论文的所有图/表及选中的核心图表；"
-            "本表由 cc_find_innovation_skill 生成，先完成文献拆解，再进行创新挖掘。",
+            "本表由 cc-find-innovation-skill 生成，先完成文献拆解，再进行创新挖掘。",
         ),
     ]
     for i, (label, value) in enumerate(rows, start=3):
@@ -880,7 +880,7 @@ def main(argv=None) -> int:
 
     wb.properties.title = "文献拆解与创新挖掘矩阵 Excel 表"
     wb.properties.subject = topic or "文献创新矩阵"
-    wb.properties.creator = "cc_find_innovation_skill"
+    wb.properties.creator = "cc-find-innovation-skill"
     wb.properties.description = "每篇论文一行，内嵌文献拆解字段、创新挖掘字段与核心图表截图"
     excel_path.parent.mkdir(parents=True, exist_ok=True)
     wb.save(str(excel_path))

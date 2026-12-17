@@ -1,6 +1,6 @@
 # 创新模块提取与公式/理论替换（阶段二）及统一数据规范
 
-> 所属技能：`cc_find_innovation_skill`
+> 所属技能：`cc-find-innovation-skill`
 > 上游输入：阶段一文献拆解结果（每篇文献的 7 维度/矩阵字段、全部图表清单与核心图表截图）
 > 下游输出：`matrix_data.json` → `scripts/build_innovation_excel.py` → 统一创新矩阵 Excel + 截图 zip
 
